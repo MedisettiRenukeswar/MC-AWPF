@@ -1,0 +1,17 @@
+Experiment,Comparison,p-value,Cohen d,d-interp,Cliffs delta,delta-interp,boot CI lo,boot CI hi,Mean diff (cm)
+noise_study,single_best_vs_mc_awpf,0.0039,13.939,large,1.000,large,8.378,9.537,8.938
+noise_study,unweighted_average_vs_mc_awpf,0.0039,86.557,large,1.000,large,1.729,1.766,1.749
+noise_study,estimate_pose_board_vs_mc_awpf,0.0039,1.201,large,0.625,large,0.015,0.090,0.050
+noise_study,sc_awpf_vs_mc_awpf,0.0039,27.560,large,1.000,large,8.057,8.612,8.361
+blur_study,single_best_vs_mc_awpf,0.0039,31.060,large,1.000,large,8.832,9.368,9.093
+blur_study,unweighted_average_vs_mc_awpf,0.0039,31.108,large,1.000,large,1.878,1.992,1.933
+blur_study,estimate_pose_board_vs_mc_awpf,0.0039,0.264,small,0.219,small,-0.037,0.067,0.015
+blur_study,sc_awpf_vs_mc_awpf,0.0039,87.262,large,1.000,large,8.353,8.533,8.447
+occlusion_study,single_best_vs_mc_awpf,0.0156,15.987,large,1.000,large,8.645,9.796,9.224
+occlusion_study,unweighted_average_vs_mc_awpf,0.0156,14.521,large,1.000,large,1.588,1.821,1.704
+occlusion_study,estimate_pose_board_vs_mc_awpf,0.0156,0.318,small,0.278,small,-0.083,0.154,0.037
+occlusion_study,sc_awpf_vs_mc_awpf,0.0156,24.307,large,1.000,large,8.122,8.823,8.475
+combined_study,single_best_vs_mc_awpf,0.0039,11.997,large,1.000,large,7.956,9.269,8.583
+combined_study,unweighted_average_vs_mc_awpf,0.0039,10.157,large,1.000,large,1.532,1.837,1.712
+combined_study,estimate_pose_board_vs_mc_awpf,0.0039,0.350,small,0.281,small,-0.146,0.431,0.112
+combined_study,sc_awpf_vs_mc_awpf,0.0039,15.781,large,1.000,large,7.540,8.457,7.977

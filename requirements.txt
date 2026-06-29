@@ -1,0 +1,4 @@
+# Core dependency - opencv-contrib-python required for cv2.aruco module
+opencv-contrib-python>=4.7.0
+numpy>=1.23
+matplotlib>=3.5

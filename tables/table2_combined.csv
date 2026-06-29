@@ -1,0 +1,9 @@
+Condition,Single-Best RMSE (cm),Unweighted Avg. RMSE (cm),Board PnP RMSE (cm),SC-AWPF RMSE (cm),MC-AWPF RMSE (cm)
+baseline,9.936,1.942,0.176,8.669,0.150
+mild_blur,8.984,1.960,0.143,8.327,0.125
+heavy_blur,9.292,2.023,0.441,7.987,0.236
+1_occ,8.717,1.923,0.226,7.598,0.177
+2_occ,11.023,1.907,0.263,9.654,0.206
+3_occ,8.454,1.851,0.369,8.710,0.276
+blur+2_occ,9.029,2.004,0.133,8.000,0.089
+heavy_blur+3_occ,9.247,2.221,1.774,8.717,1.352

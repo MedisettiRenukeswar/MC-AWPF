@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Generated outputs — user creates these on their machine
+outputs/camera.npz
+outputs/snapshots/
+outputs/aruco_webcam_record.mp4
+outputs/cam*.npz
+real_world_data/raw/
+real_world_data/processed/
+
+# Machine-specific calibration files
+camera_profiles/*.npz
+outputs/rig_calibration.json
+
+# Temp
+*.tmp
+*.bak

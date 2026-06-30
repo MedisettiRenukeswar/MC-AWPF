@@ -166,5 +166,8 @@ Results saved to `experiments_v3/results/`.
 ## Contact
 
 **Medisetti Renukeswar** — medisettirenukeswar83@gmail.com
+## Publication
 
+📄 Paper: MC-AWPF: Multi-Camera Adaptive Weighted Pose Fusion for Robust 6-DoF ArUco Board Estimation  
+DOI: https://doi.org/10.13140/RG.2.2.14788.80000
 LinkedIn: [linkedin.com/in/renukeswar-medisetti-rk](https://www.linkedin.com/in/renukeswar-medisetti-rk/)
